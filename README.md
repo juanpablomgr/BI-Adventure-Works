@@ -35,7 +35,7 @@ accionables para la toma de decisiones.
 |---|---|
 | **Extract** | Carga de 9 archivos CSV (ventas 2015/2016/2017, clientes, productos, categorías, subcategorías, devoluciones y territorios) |
 | **Transform** | Anexado de las 3 tablas de ventas en una sola tabla de hechos, validación de tipos de dato, conversión de fechas a `MM/DD/YYYY`, creación de tabla calendario |
-| **Load** | Carga del modelo estrella al motor de Power BI (VertiPaq) |
+| **Load** | Carga del modelo estrella al motor de Power BI |
 | **Business Intelligence** | Medidas DAX + 8 visualizaciones estratégicas distribuidas en un dashboard ejecutivo |
  
 ---
@@ -84,10 +84,6 @@ accionables para la toma de decisiones.
 ---
  
 ## 💡 Insights de negocio
- 
-Este análisis no se queda en el reporte: convierte los datos transaccionales
-en decisiones concretas que la dirección comercial de AdventureWorks puede
-ejecutar de inmediato:
  
 - **Diversificación de portafolio**: con el 95% de los ingresos concentrados en *Bikes*, el negocio está expuesto a un solo segmento. El dashboard permite cuantificar cuánto ingreso adicional podría capturarse impulsando *Accessories* y *Clothing*, reduciendo el riesgo de dependencia de una sola categoría.
 - **Priorización de inversión por territorio**: al identificar que EE.UU. y Australia concentran ~62% de los ingresos, marketing y logística pueden priorizar presupuesto y stock hacia esos mercados en lugar de repartirlo de forma pareja.
