@@ -1,4 +1,4 @@
-# 📊 Business Intelligence — Ventas AdventureWorks 2015-2017
+# 📊 Business Intelligence — Ventas AdventureWorks
  
 Este proyecto presenta un análisis integral del desempeño comercial de
 **AdventureWorks**, documentando todo el ciclo de vida de los datos: desde la
