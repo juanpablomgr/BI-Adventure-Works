@@ -124,7 +124,7 @@ BI-Adventure-Works/
 ├── picture/
 │   ├── dashboard.png
 │   └── modelado_datos.png
-├── WE_PBIA_GRUPO_08_25022026.pbix         # Modelo + dashboard de Power BI
+├── BI_V_AW.pbix        # Modelo + dashboard de Power BI
 └── README.md
 ```
  
